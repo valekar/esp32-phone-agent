@@ -1,0 +1,10 @@
+reference/upstream/
+.DS_Store
+*.bin
+build/
+.pio/
+secrets.h
+.build-logs/
+CLAUDE.local.md
+.agents/
+.claude/
